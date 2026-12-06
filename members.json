@@ -29,7 +29,7 @@
   "twitter_username": null,
   "public_repos": 549,
   "public_gists": 13,
-  "followers": 5582,
+  "followers": 5583,
   "following": 599,
   "created_at": "2016-12-05T15:47:47Z",
   "updated_at": "2026-11-12T11:24:39Z"
@@ -311,16 +311,16 @@
   "company": null,
   "blog": "",
   "location": "Bursa, Türkiye",
-  "email": null,
+  "email": "lareii@proton.me",
   "hireable": null,
-  "bio": null,
+  "bio": "compsci student",
   "twitter_username": null,
   "public_repos": 7,
   "public_gists": 0,
   "followers": 102,
   "following": 36,
   "created_at": "2020-10-16T14:12:43Z",
-  "updated_at": "2026-12-02T21:08:38Z"
+  "updated_at": "2026-12-06T11:01:43Z"
 }
 ,
 {
@@ -713,7 +713,7 @@
   "twitter_username": null,
   "public_repos": 56,
   "public_gists": 4,
-  "followers": 25,
+  "followers": 24,
   "following": 30,
   "created_at": "2023-05-02T17:19:25Z",
   "updated_at": "2026-11-28T05:26:24Z"
@@ -1076,7 +1076,7 @@
   "followers": 32,
   "following": 29,
   "created_at": "2024-10-17T07:26:44Z",
-  "updated_at": "2026-11-27T15:16:38Z"
+  "updated_at": "2026-12-06T04:58:28Z"
 }
 
 ]
