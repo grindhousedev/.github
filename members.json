@@ -173,7 +173,7 @@
   "twitter_username": null,
   "public_repos": 0,
   "public_gists": 0,
-  "followers": 13506,
+  "followers": 13507,
   "following": 0,
   "created_at": "2008-05-13T06:14:25Z",
   "updated_at": "2018-04-10T17:22:33Z"
@@ -209,7 +209,7 @@
   "twitter_username": null,
   "public_repos": 0,
   "public_gists": 0,
-  "followers": 13506,
+  "followers": 13507,
   "following": 0,
   "created_at": "2008-05-13T06:14:25Z",
   "updated_at": "2018-04-10T17:22:33Z"
@@ -356,7 +356,7 @@
   "followers": 40,
   "following": 18,
   "created_at": "2022-07-21T19:05:41Z",
-  "updated_at": "2026-12-11T00:52:17Z"
+  "updated_at": "2026-12-22T06:52:19Z"
 }
 ,
 {
@@ -709,14 +709,14 @@
   "location": "Ankara, Turkey",
   "email": null,
   "hireable": null,
-  "bio": "Student [at] Hacettepe University",
+  "bio": "Student at Hacettepe University",
   "twitter_username": null,
   "public_repos": 56,
   "public_gists": 4,
   "followers": 24,
   "following": 30,
   "created_at": "2023-05-02T17:19:25Z",
-  "updated_at": "2026-12-20T19:54:42Z"
+  "updated_at": "2026-12-22T05:05:09Z"
 }
 ,
 {
@@ -1038,7 +1038,7 @@
   "public_repos": 119,
   "public_gists": 15,
   "followers": 234,
-  "following": 2284,
+  "following": 2285,
   "created_at": "2021-07-27T12:04:08Z",
   "updated_at": "2026-12-21T16:23:57Z"
 }
